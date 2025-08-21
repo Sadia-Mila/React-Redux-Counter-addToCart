@@ -4,7 +4,7 @@ import Heading from "./Heading";
 import { FaHeart, FaShoppingCart  } from "react-icons/fa";
 import Flex from "./Flex";
 import Compare from "../assets/Icons/Compare";
-import ProductInfo from "./Productinfo";
+import ProductInfo from '/src/component/ProductInfo';
 
 const Product = ({imgSrc, imgAlt, imgclassName, badgeText, badgeclassName, productInfoName, productPrice}) => {
   const handleAddToCart = () =>{
